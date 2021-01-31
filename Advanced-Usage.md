@@ -1,0 +1,1 @@
+An example containing more advanced usage with Typescript, arguments, input types, object types, added scalars, enums, schema generation, etc. can be found in this repository: https://github.com/big213/jomql-starwars
