@@ -5,4 +5,4 @@ Possible upcoming objectives include but are not limited to:
 - Support for interfaces
 - Support for inline fragments
 
-Please feel free to get involved by joining our Discord server.
+Please feel free to get involved by joining our [Discord server](https://discord.gg/HTmwsfYT).
