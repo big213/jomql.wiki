@@ -51,3 +51,5 @@ module.exports = new JomqlRootResolverType({
 });
 
 ```
+
+Code available at this repository: https://github.com/big213/jomql-hello-world
