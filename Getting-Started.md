@@ -55,7 +55,6 @@ module.exports = new JomqlRootResolverType({
 ## Running the code
 
 ```
-npm install
 node .
 ```
 
