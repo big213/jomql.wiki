@@ -52,4 +52,23 @@ module.exports = new JomqlRootResolverType({
 
 ```
 
+### Running the code
+
+```
+npm install
+node .
+```
+
+## Example Requests
+
+```
+POST http://localhost:8080/jomql
+{
+  "getHelloWorld": true
+}
+```
+
+```
+GET http://localhost:8080/hello_world
+```
 Code available at this repository: https://github.com/big213/jomql-hello-world
