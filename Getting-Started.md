@@ -1,6 +1,6 @@
 JomQL is available as an NPM package. It is built on top of the express.js framework. To install jomQL in your express project, you will need to run `npm install --save jomql`.
 
-# Hello World Example
+# Hello World Basic Example
 
 From an empty project directory, do the following:
 
@@ -36,18 +36,18 @@ app.listen(port, () => {
 // schema.js
 // register the root resolver
 
-const { JomqlRootResolverType, BaseScalars } = require("jomql");
+const { JomqlRootResolverType, BaseScalars, lookupSymbol } = require("jomql");
 
 module.exports = new JomqlRootResolverType({
   name: "getHelloWorld",
-  method: "get",
-  route: "hello_world",
+  restOptions: {
+    method: "get",
+    route: "/hello_world",
+    query: lookupSymbol,
+  },
   allowNull: false,
   type: BaseScalars.string,
   resolver: () => "Hello World",
 });
+
 ```
-
-
-
-
