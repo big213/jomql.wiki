@@ -52,7 +52,7 @@ module.exports = new JomqlRootResolverType({
 
 ```
 
-### Running the code
+## Running the code
 
 ```
 npm install
